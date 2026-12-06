@@ -2,7 +2,7 @@
 
 App sencilla para anotar gastos e ingresos, poner topes por categoría y ver cuánto te queda en la quincena o el mes.
 
-**Abrir la app:** https://ayuso0717.github.io/cuentas-claras/
+**Abrir la app:** https://ayuso0717.github.io/Cuentas-claras/
 
 - Se instala desde el navegador ("Agregar a inicio" en iPhone/Safari, "Instalar app" en Android/Chrome).
 - Funciona sin internet.
