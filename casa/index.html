@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cuentas de Casa</title>
+  <meta name="description" content="Pagos y deudas de la casa. Los datos se guardan solo en este teléfono.">
+  <meta name="theme-color" content="#1f4e79">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Cuentas de Casa">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1 id="titulo">Cuentas de Casa</h1>
+    <span class="piloto">Piloto</span>
+  </header>
+  <div id="avisos"></div>
+  <main id="vista"></main>
+  <button id="btnAgregar" class="fab" aria-label="Anotar">+</button>
+  <nav class="tabs" aria-label="Secciones">
+    <button data-tab="inicio" class="activo"><span class="ico">🏠</span>Inicio</button>
+    <button data-tab="pagos"><span class="ico">📅</span>Pagos</button>
+    <button data-tab="deudas"><span class="ico">📉</span>Deudas</button>
+    <button data-tab="dinero"><span class="ico">💵</span>Dinero</button>
+    <button data-tab="ajustes"><span class="ico">⚙️</span>Ajustes</button>
+  </nav>
+  <dialog id="dlg"></dialog>
+  <noscript>Esta app necesita JavaScript activado.</noscript>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
